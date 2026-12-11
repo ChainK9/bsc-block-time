@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 (2026-12-12)
+
+- Jenner (BEP-706, 2026-12-08 02:30 UTC) now has its first block, 138,067,020, resolved on two public
+  RPCs. Block time stays 450 ms (0.45005 s measured over 20,000 blocks after it), so earlier answers
+  were right; offline estimates now anchor at Jenner too.
+- The weekly upstream check fails the CI run instead of passing quietly, so a missing fork shows.
+- viem 2.58.13 (pulls ws 8.23 or newer, for GHSA-37g9-w4hg-h9qr). `npm audit` is clean.
+
 ## 0.2.0 (2026-11-24)
 
 - `src/BscClock.sol`: a Foundry test helper that moves `block.number` and `block.timestamp` together

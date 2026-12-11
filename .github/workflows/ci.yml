@@ -46,11 +46,11 @@ jobs:
       - run: node bin/bsc-block-time.js when 35000000
       - run: node scripts/check-accuracy.mjs
 
-  # Weekly: fail if bnb-chain/bsc has a fork time or block interval the table lacks.
+  # Fails the run (red, with GitHub's failure email) if bnb-chain/bsc has a fork time or block
+  # interval the table lacks, or a fork has activated without a resolved first block.
   upstream:
     if: github.event_name == 'schedule' || github.event_name == 'push'
     runs-on: ubuntu-latest
-    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

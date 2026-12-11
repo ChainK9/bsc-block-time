@@ -161,7 +161,7 @@ fork time. Reproduce with `node scripts/resolve-forks.mjs`.
 | Fermi | BEP-619 | 2026-01-14 02:30:00 | 75,140,593 | 0.45 s |
 | Osaka/Mendel | | 2026-04-28 02:30:00 | 95,090,937 | 0.45 s |
 | Pasteur | | 2026-08-25 02:30:00 | 117,920,136 | 0.45 s |
-| Jenner | BEP-706 | 2026-12-08 02:30:00 | not yet | 0.45 s |
+| Jenner | BEP-706 | 2026-12-08 02:30:00 | 138,067,020 | 0.45 s |
 
 Jenner adds a millisecond block-time precompile at `0x70`; `block.timestamp` stays in seconds.
 Output assumes no interval change after Jenner.
@@ -204,8 +204,8 @@ accumulated drift beyond the projection distance.
 
 - Weekly CI check against `bnb-chain/bsc` (`scripts/check-upstream.mjs`, already here): a new fork or
   block interval fails the job, and the table is updated the week it is scheduled.
-- Jenner (2026-12-08): a release that week. Millisecond block times where the header has them, and a
-  note for contracts that call the `0x70` precompile.
+- Jenner (2026-12-08) is in the table since 0.2.1. Next: millisecond block times where the header has
+  them, and a note for contracts that call the `0x70` precompile.
 - A growing dictionary of getters and constants from real contracts.
 - A survey of recent BSC tokens that read `block.number`, published as a dated report.
 - `--sarif` output and a GitHub Action, to run `scan` in your CI.

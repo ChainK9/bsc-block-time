@@ -15,7 +15,7 @@ export const FORKS = [
   { name: "Osaka/Mendel", bep: "", time: 1777343400, ms: 450, block: 95090937, ts: 1777343400 },
   { name: "Pasteur", bep: "", time: 1787625000, ms: 450, block: 117920136, ts: 1787625000 },
   // 2026-12-08. BEP-706 adds a millisecond block-time precompile at 0x70; block.timestamp stays in seconds.
-  { name: "Jenner", bep: "BEP-706", time: 1796697000, ms: 450, block: null, ts: null },
+  { name: "Jenner", bep: "BEP-706", time: 1796697000, ms: 450, block: 138067020, ts: 1796697000 },
 ];
 
 // Block 1 (block 0 carries a placeholder timestamp). Measured on a public RPC.
