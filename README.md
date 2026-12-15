@@ -222,5 +222,5 @@ node scripts/check-upstream.mjs      # network: fork table against bnb-chain/bsc
 forge test                           # BscClock.sol (Foundry, no network)
 ```
 
-MIT licensed. [chaink9.com](https://chaink9.com) checks tokens on BSC, Ethereum and Base by forking
-the chain and trading them.
+MIT licensed. [chaink9.com](https://chaink9.com) checks tokens on BNB Chain, Ethereum, Base, Arc
+and Solana (beta) by forking the chain and trading them.
